@@ -5,7 +5,7 @@
 
 This short course is an introduction to the Material Point Method (MPM) through the use of Anura3D Software, geared towards new users of MPM software. The course instructors are from the Anura3D Research Community: Abdel Alsardi, Dr. Luis Zambrano-Cruzatty, and Jonathan Moore.
 
-You can [register here](http://mpmworkshop2024.eventbrite.com/) or using the same link as the MPM workshop registration on the main page. The short course is limited to a maximum of 20 participants, on a first-come first-served basis. Registering for the MPM worskshop does NOT automatically register you for the Anura3D Short Course.
+You can [register here](http://mpmworkshop2024.eventbrite.com/) or using the same link as the MPM workshop registration (https://www.mpmworkshop.com/home). The short course is limited to a maximum of 20 participants, on a first-come first-served basis. Registering for the MPM worskshop does NOT automatically register you for the Anura3D Short Course.
 
 **When & Where**
 
