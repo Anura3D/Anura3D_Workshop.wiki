@@ -29,7 +29,7 @@ This section of the page is still in progress. Check back later for more updates
 
 ### Colab notebook link
 We'll be using colab to run and plot an oedometer problem vs. Terzaghi's analytical solution <br>
-[Colab link](<https://colab.research.google.com/github/Anura3D/Anura3D_Workshop/blob/main/1)_Running_Oedometer.ipynb#scrollTo=EXId9tkdrrbP>)
+[Colab link](<https://colab.research.google.com/github/Anura3D/Anura3D_Workshop/blob/main/1)_Running_Oedometer.ipynb#scrollTo=DhcH2_snBX6y>)
 
 
 ### Requirements for following along with the examples
