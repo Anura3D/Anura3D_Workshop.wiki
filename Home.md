@@ -42,7 +42,9 @@ The instructions for GiD can be found in the first part of chapter 2. The instru
 GiD will be used to generate the structure of the models and to generate the input files for Anura3D.
 
 For convience some of the links that are needed to get started with GiD are duplicated from the tutorial manual here:
+
 GiD Simulation Download page: [link](https://www.gidsimulation.com/gid-for-science/downloads/)
+
 GiD Simulation Temp. license: [link](https://www.gidsimulation.com/pricing/password/)
 
 #### Paraview
