@@ -3,7 +3,7 @@
 ## About
 **General Information**
 
-This short course is an introduction to the Material Point Method (MPM) through the use of Anura3D Software, geared towards new users of MPM software. The course instructors are from the Anura3D Research Community: Abdel Alsardi, Dr. Luis Zambrano-Cruzatty, and Jonathan Moore.
+This short course is an introduction to the Material Point Method (MPM) through the use of Anura3D Software, geared towards new users of MPM software. The course instructors are from the Anura3D Research Community: Abdel Alsardi and Jonathan Moore.
 
 You can [register here](http://mpmworkshop2024.eventbrite.com/) or using the same link as the MPM workshop registration (https://www.mpmworkshop.com/home). The short course is limited to a maximum of 20 participants, on a first-come first-served basis. Registering for the MPM worskshop does NOT automatically register you for the Anura3D Short Course.
 
@@ -30,3 +30,20 @@ This section of the page is still in progress. Check back later for more updates
 ### Colab notebook link
 We'll be using colab to run and plot an oedometer problem vs. Terzaghi's analytical solution <br>
 [Colab link](<https://colab.research.google.com/github/Anura3D/Anura3D_Workshop/blob/main/1)_Running_Oedometer.ipynb#scrollTo=EXId9tkdrrbP>)
+
+
+### Requirements for following along with the examples
+GiD and Paraview will be required for the workshop. The instructions to download and set up both can be found in the Anura3D tutorial manual. The 
+The tutorial manual is available [here](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2024.pdf) for download.
+The instructions for GiD can be found in the first part of chapter 2. The instructions for downloading paraview can be found in chapter 2.5.
+
+#### GiD
+
+GiD will be used to generate the structure of the models and to generate the input files for Anura3D.
+
+For convience some of the links that are needed to get started with GiD are duplicated from the tutorial manual here:
+GiD Simulation Download page: [link](https://www.gidsimulation.com/gid-for-science/downloads/)
+GiD Simulation Temp. license: [link](https://www.gidsimulation.com/pricing/password/)
+
+#### Paraview
+Paraview will be used to view some of the output of the Anura3D simulation.
