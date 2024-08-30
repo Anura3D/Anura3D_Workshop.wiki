@@ -25,7 +25,7 @@ See more information and register for the workshop here: https://www.mpmworkshop
 This section of the page is still in progress. Check back later for more updates. Below are works in progress...
 
 ### Powerpoint link
-(Powerpoint presentation link)
+[Link](https://virginiatech-my.sharepoint.com/:p:/g/personal/jonathanm_vt_edu/EYtJRZVHWM9KpyNOFHKiIwMBxrKeIPFQH1nzo_43KCEl_w?e=Ho0Sh6)
 
 ### Colab notebook link
 We'll be using colab to run and plot an oedometer problem vs. Terzaghi's analytical solution <br>
