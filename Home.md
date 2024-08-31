@@ -11,10 +11,11 @@ You can [register here](http://mpmworkshop2024.eventbrite.com/) or using the sam
 
 The short course will be held after the conclusion of the MPM conference, on September 6th 2024 from 1:00pm to 5:00pm (PT).
 
-### Location
-The ANURA3D workshop will be held in Room #539 Davis Hall at UC Berkeley, the main building for the Dept. of Civil and Environmental Engineering. It takes about a 20-minute walk from the workshop venue. 
+#### When 
+September 6th 2024 Following the MPM Workshop from 1pm to 5PM (PT)
 
-When: September 6th 2024 Following the MPM Workshop from 1pm to 5PM (PT)
+#### Location
+The ANURA3D workshop will be held in Room #539 Davis Hall at UC Berkeley, the main building for the Dept. of Civil and Environmental Engineering. It takes about a 20-minute walk from the workshop venue. 
 
 ### Requirements
 
