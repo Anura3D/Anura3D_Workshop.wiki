@@ -52,3 +52,12 @@ GiD Simulation Temp. license: [link](https://www.gidsimulation.com/pricing/passw
 Paraview will be used to view some of the output of the Anura3D simulation.
 
 Paraview Download page: [link](http://www.paraview.org/download)
+
+### Requirements for compiling Anura3D 
+To participate in compiling Anura3D on your own computer the following are required:
+* [Intel Fortran compiler](https://www.intel.com/content/www/us/en/developer/articles/tool/oneapi-standalone-components.html)
+* [Visual Studio 2022 or 2019 version preferred- 2024 version not tested](https://visualstudio.microsoft.com/vs/community/)
+
+ More detailed instructions for installing the software is detailed in the [tutorial manual](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2024.pdf). 
+
+**NOTE** The tutorial manual suggests to install the entire Intel OneApi toolbox this isn't necessary. The Intel Fortran Compiler alone is sufficient.
