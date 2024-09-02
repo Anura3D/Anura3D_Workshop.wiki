@@ -60,4 +60,4 @@ To participate in compiling Anura3D on your own computer the following are requi
 
  More detailed instructions for installing the software is detailed in the [tutorial manual](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2024.pdf). 
 
-**NOTE** The tutorial manual suggests to install the entire Intel OneApi toolbox this isn't necessary. The Intel Fortran Compiler alone is sufficient.
+**NOTE**: The tutorial manual suggests to install the entire Intel OneApi toolbox this isn't necessary. The Intel Fortran Compiler alone is sufficient.
