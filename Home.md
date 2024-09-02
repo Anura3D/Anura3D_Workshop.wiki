@@ -55,8 +55,8 @@ Paraview Download page: [link](http://www.paraview.org/download)
 
 ### Requirements for compiling Anura3D 
 To participate in compiling Anura3D on your own computer the following are required:
-* [Intel Fortran compiler](https://www.intel.com/content/www/us/en/developer/articles/tool/oneapi-standalone-components.html)
-* [Visual Studio 2022 or 2019 version preferred- 2024 version not tested](https://visualstudio.microsoft.com/vs/community/)
+* [Intel Fortran compiler](https://www.intel.com/content/www/us/en/developer/articles/tool/oneapi-standalone-components.html#inpage-nav-6-2)
+* [Visual Studio (2022 or 2019 version preferred - 2024 version not tested)](https://visualstudio.microsoft.com/vs/community/)
 
  More detailed instructions for installing the software is detailed in the [tutorial manual](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2024.pdf). 
 
