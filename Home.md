@@ -18,7 +18,7 @@ See more information and register for the workshop here: https://www.mpmworkshop
 This section of the page is still in progress. Check back later for more updates. Below are works in progress...
 
 ### Powerpoint link
-[Link](https://virginiatech-my.sharepoint.com/:p:/g/personal/jonathanm_vt_edu/EYtJRZVHWM9KpyNOFHKiIwMBxrKeIPFQH1nzo_43KCEl_w?e=Ho0Sh6)
+[Link](https://github.com/Anura3D/Anura3D_Workshop/blob/main/2_Overview%20of%20Anura3D.pptx)
 
 ### Colab notebook link
 We will be using "Colab" to run and plot an oedometer problem vs. Terzaghi's analytical solution <br>
